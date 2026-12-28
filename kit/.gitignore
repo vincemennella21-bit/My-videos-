@@ -1,0 +1,11 @@
+node_modules/
+k.onnx
+v.bin
+*.wav
+*.jpg
+*.mp4
+timing.json
+index.html
+l.txt
+__pycache__/
+package*.json
