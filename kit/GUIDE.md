@@ -17,3 +17,4 @@ Blocky 3D game world, like the popular blocky "In this town" stories, using ONLY
 - Camera low to the ground, following behind or in front of characters; slow push-ins; parked cars, fences, mailboxes and trees in the foreground for depth.
 - Full bodies walking and acting in most shots, face close-ups for reactions.
 - Mix the mood across the day: some spooky, some funny, some sweet.
+Keep colored lights near characters weak (intensity 3 to 6) so skin and clothes keep their colors.
