@@ -18,3 +18,21 @@ Blocky 3D game world, like the popular blocky "In this town" stories, using ONLY
 - Full bodies walking and acting in most shots, face close-ups for reactions.
 - Mix the mood across the day: some spooky, some funny, some sweet.
 Keep colored lights near characters weak (intensity 3 to 6) so skin and clothes keep their colors.
+
+## CHARACTER LOOK (owner's standing request, Dec 28, 2026). This overrides `guy`/`dog` and the commands above
+The owner wants every character from now on to look like the ones in `the-lost-door.mp4`: blocky toy avatars with separate square arms and legs, a rounded cylinder head, big glossy drawn eyes, thick brows, sculpted hair and printed shirt fronts. They are our own designs, so the "never copy" rules above still apply. Build new episodes with `kit/avatar/`, not `kit/engine/`.
+
+1. `sh kit/avatar/setup.sh`, then read `kit/avatar/lib.js` and `kit/episodes/the-lost-door/` (worked example).
+2. Make `kit/episodes/<slug>/` with three files:
+   - `script.txt`: one `id|line|pause after (s)` per row. Put `~` after an id (`end~|...`) to say that line slower. The voice is chosen in `avatar/voice.py`: young, fast, excited, short pauses. Keep it.
+   - `main.js`: copy the example, then rewrite the cast, sets and `SH`. `SH[id]` = list of shots `[weight, set, light, camFrom, camTo, lookFrom, lookTo or 0, fov, (t,p)=>{...}]`; every id in script.txt (without `~`) needs an entry. Shots render out of order, so each one must place everything it uses. Characters: `person({skin,shirt,pants,shoe,hc,hair,sc,decal,...})` with `.at(x,y,z,turn,face)`, `.walk(t)`, `.idle(t)`, `.sit()`, `.kneel()`, `.arms(l,r,outL,outR)`, `.look()`. Faces: smile happy shock sad cry joycry sleep worry blow yell. Dog: `dog()`.
+   - `audio.py`: copy the example, then change the sound-effect cues. `sh[i]` = start of shot i, `S[id]` = (start, end) of a line.
+3. Run from the repository root:
+   - `python3 kit/avatar/voice.py kit/episodes/X` (no MISMATCH lines wanted; the last number of its first line is the length)
+   - `cd kit && python3 avatar/film.py episodes/X sheet` renders one still per shot into `episodes/X/st/` and writes `shots.json`; montage and LOOK, fix, repeat
+   - `python3 episodes/X/audio.py` (needs shots.json)
+   - with N = round(length*30): `python3 avatar/film.py episodes/X run 0 N/2 A` and `... run N/2 N B` in parallel in the background (about 0.7 to 1.4 s a frame), poll until A.mp4 and B.mp4 exist
+   - `sh avatar/finish.sh episodes/X ../X.mp4`
+4. Look for: arms in front of faces, characters cut off at the sides (the frame is narrow), captions over faces, furniture blocking the camera, blown-out glows.
+
+Give each episode its own people and outfits. Junie, Biscuit and Mr. Alder may come back when the story suits them. The House style above (glowing hook, blue nights, low cameras) still applies.

@@ -9,3 +9,13 @@ index.html
 l.txt
 __pycache__/
 package*.json
+
+avatar/node_modules/
+avatar/models/
+avatar/package*.json
+episodes/*/st/
+episodes/*/*.wav
+episodes/*/*.mp4
+episodes/*/l.txt
+episodes/*/time.json
+episodes/*/shots.json

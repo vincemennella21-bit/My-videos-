@@ -1,0 +1,46 @@
+hook1|In this town, every birthday, a brand new door shows up on your house.|.1
+hook2|And you can never, ever open it.|.3
+night|Nobody knows where they come from. You blow out your candles, you go to sleep,|.05
+morn|and in the morning, there it is!|.2
+alder1|Mr. Alder down the street is eighty one years old. So he has eighty one doors!|.08
+alder2|He can barely find the real one!|.25
+rules|There are only three rules.|.12
+r1|One: don't knock.|.12
+r2|Two: don't look through the keyhole.|.12
+r3|And three: if something knocks from the other side, you do not answer.|.35
+red1|One guy broke the rules. He opened a red door, just to take a look.|.12
+red2~|The next morning, the door was gone. And so was he.|.35
+paint|So everybody just paints around them, and pretends they're not there.|.25
+junie|But then there's Junie. Junie had ten doors, and she didn't care about any of them.|.08
+bis1|Because Junie had Biscuit!|.15
+bis2|Biscuit was a small brown dog with one floppy ear, and they did everything together.|.1
+bis3|He walked her to school.|.05
+bis4|He stole her pancakes.|.1
+bis5|And every single night, he scratched on her bedroom door, three times, until she let him in.|.95
+storm1|But one night, there was a storm.|.35
+storm2|The thunder was so loud that Biscuit got scared. And he ran.|.4
+look1|Junie looked everywhere. She put up two hundred posters.|.1
+look2|She left the porch light on every single night.|.15
+look3|One week. One month. Then, the whole winter.|.35
+bday1|And then came her eleventh birthday. She blew out her candles, and she only wished for one thing.|.3
+door1|The next morning, there was a new door. It was small. It was brown.|.1
+door2|And it was way too short for a person.|.3
+bed|That night, she's lying in bed, and she hears it.|1.15
+bed2|It was coming from behind the door!|.25
+warn1|Everybody told her, don't do it! It's a trick!|.1
+warn2|Mr. Alder grabbed her hand and said, doors take things, Junie. They never give them back.|.3
+kneel~|But Junie knelt down, and she whispered: Biscuit?|.35
+bark|And something behind that door, barked.|.75
+open|So she opened it.|.55
+hall1|There was no monster. There was just a long, long hallway, full of every lost thing in town.|.1
+hall2|Odd socks. Old kites. Baby teeth. Even Mr. Alder's wedding ring!|.2
+hall3|See, the doors were never taking things. They were keeping them safe!|.12
+hall4|Every door had something you lost, just waiting for you to come and get it. And everyone was too scared to look.|.25
+guy|Even the red door guy! He wasn't gone. He found his long lost brother, and they moved to the beach!|.25
+ring|And Mr. Alder? Eighty one years old, he opened his very first door.|.5
+run1|But Biscuit? Biscuit had been sitting behind that door all winter long.|.1
+run2|Scratching. Every single night. Three times.|.15
+run3~|Because he knew that she would let him in.|.6
+hug~|And how do I know all this?|.4
+end1~|Because I still have the floppy ear.|.35
+end2|And I still steal her pancakes!|1.3
