@@ -1,0 +1,19 @@
+hook1|In this town, the mannequins move when you blink.|.12
+hook2|One blink, and they're waving. Two blinks, and they're outside!|.2
+rule|So nobody here ever blinks alone.|.1
+shift|We do it in shifts. Blinking! Got you. Blinking! Got you.|.2
+lids|My neighbor even draws eyes on his eyelids!|.25
+me1|But last night, I walked home alone. And I got dust in my eye.|.25
+b1|Blink. They were out of the store.|.2
+b2|Blink. They were halfway down the street!|.2
+b3~|Blink. They were all around me.|.4
+circ|But they weren't looking at me. They had their backs to me. Like guards!|.25
+point|And every single one was pointing at the same streetlight.|.25
+count|Now, my street has six streetlights. That night, there were seven.|.4
+open~|And number seven opened its eyes.|.4
+rule2|See, the mannequins move when you blink. But that thing? It moves when you don't!|.25
+shut|So I squeezed my eyes shut. And I heard plastic feet, running!|.35
+clang|Clang!|.4
+after|When I looked, there were six streetlights again. And one mannequin gave me a thumbs up.|.3
+end1|So if you ever see them, don't stare. Just blink, and let them work.|.3
+end2~|Because you haven't blinked this whole video, have you?|1.5
