@@ -18,7 +18,7 @@ for id,txt,p in S:
         cur[1]=q.end;cur[2]+=q.phoneme
     g2=[]
     for b,e_,ph in gr:
-        if re.sub('[ˈˌ]','',ph) in('ɪnðə','ɔnðə','ʌvðə','ðɛɹɑːɹ','fɹʌmðɪ','duːnɑːt','wʌzɐ','ðɛɹwʌz','fɚɹə','hɐdbɪn','ˌaʊɾəv','aʊɾəv'):h=(b+e_)/2;g2+=[(b,h),(h,e_)]
+        if re.sub('[ˈˌ]','',ph) in('ɪnðə','ɔnðə','ʌvðə','ðɛɹɑːɹ','fɹʌmðɪ','duːnɑːt','wʌzɐ','ðɛɹwʌz','fɚɹə','hɐdbɪn','ˌaʊɾəv','aʊɾəv','təbi','ðɛɹwɜː','ðɛɹwɜːɹ'):h=(b+e_)/2;g2+=[(b,h),(h,e_)]
         else:g2.append((b,e_))
     gr=g2
     if len(gr)!=len(ws):print('MISMATCH',id,len(ws),len(gr),''.join(q.phoneme for q in tm))

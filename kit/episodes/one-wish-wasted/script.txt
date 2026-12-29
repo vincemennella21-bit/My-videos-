@@ -1,0 +1,21 @@
+hook1|In this town, everybody gets one wish. I wasted mine.|.12
+hook2|A star falls into your hands, you say it out loud, and boom! It's real.|.15
+fly|My sister wished she could fly.|.12
+may|The mayor wished to be taller. But he forgot to say when to stop!|.15
+gold|And Mr. Penny wished for a mountain of gold.|.25
+me1|Then my star came. And I had a whole list!|.12
+me2|But I skipped dinner that night. And I was so hungry.|.2
+me3~|So I looked at that star, and I said: man, I wish I had a grilled cheese.|.4
+poof|Poof! One grilled cheese.|.3
+laugh|The whole town laughed at me. For a year!|.35
+snow1|Then came the big snow. It buried every single road.|.12
+snow2|No trucks. No food. Eleven days!|.15
+bite0|Mr. Penny tried to eat his gold. He lost a tooth!|.25
+rem|And that's when I remembered. I never finished my sandwich.|.2
+warm|It was a year old. And it was still warm!|.2
+grow|So I took a bite. And the bite grew back!|.25
+split|So I ripped it in half. Now there were two! Then four! Then a thousand!|.25
+feed|And I fed the whole entire town. With one sandwich!|.3
+stat|So now there's a statue in the middle of town. It's not me. It's the sandwich.|.35
+end1~|Best wish I ever wasted.|.4
+end2|But I really should've said: with bacon!|1.4
