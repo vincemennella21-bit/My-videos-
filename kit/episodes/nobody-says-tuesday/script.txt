@@ -1,0 +1,21 @@
+hook1|In this town, nobody can say the word Tuesday.|.08
+hook2|If you do, poof! You're gone.|.3
+mail|The mailman said it once. Poof!|.15
+wea|The weather guy said it on live TV. Poof!|.25
+cal|So now our calendars go Monday, then Wednesday.|.12
+gran|And Grandma Dot's birthday is on the missing day, so she's been seven for sixty years!|.3
+wren1|Then a new girl moved in. Her name was Wren.|.1
+wren2|And on her very first day, she goes: Hey, what happened to Tuesday?|.4
+poof|Poof!|.45
+glow1|But that night, my calendar started glowing. Right between Monday and Wednesday.|.12
+glow2|So I touched it. And I fell in!|.45
+tue1|And there it was. A whole secret Tuesday!|.15
+tue2|The mailman had a trampoline. The weather guy was making tacos!|.12
+tue3|Nobody was ever gone. They were having the best day of the week without us!|.25
+ask|And Wren said: who would ever get rid of this?|.3
+quiet|I got really quiet.|.35
+conf|Because four years ago, I had a math test. And I said: I hope Tuesday never comes.|.4
+door|Then somebody tapped my shoulder. It was my teacher.|.2
+pen|She said: there you are! Pencils out!|.35
+end1~|Four whole years to study.|.25
+end2~|And I still got a D.|1.3

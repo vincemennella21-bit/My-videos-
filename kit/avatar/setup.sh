@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 pip install --break-system-packages -q kokoro-onnx soundfile scipy onnx playwright
-[ -d node_modules/three ] || npm i --no-save --silent three@0.188.0
+[ -d node_modules/three ] || npm i --prefix . --no-save --silent three@0.188.0
 mkdir -p models; cd models
 U=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -f voices-v1.0.bin ] || curl -sfL -o voices-v1.0.bin $U/voices-v1.0.bin
