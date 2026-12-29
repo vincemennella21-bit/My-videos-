@@ -1,0 +1,18 @@
+hook1|In this town, the ice cream truck only comes at 3 AM.|.1
+hook2|Nobody's ever seen the driver. And there's one rule: don't eat the ice cream!|.2
+curt|So everybody shuts their curtains, and waits for it to leave.|.15
+me|But it was July. And I really wanted ice cream.|.15
+go|So I snuck outside in my pajamas.|.2
+win1|The window slid open.|.1
+win2|And the ice cream guy looked like he hadn't slept in a hundred years!|.2
+menu|And the flavors were so weird. Falling Forever. Late For School. Giant Chicken?|.25
+lick|So I took one lick.|.4
+chick|And a giant chicken chased me through my school!|.35
+real1|That's when I got it. It wasn't ice cream. It was nightmares!|.25
+real2|Every night at 3 AM, he scoops the bad dreams right out of our heads.|.15
+real3|That's why nobody in this town ever has one.|.3
+ask1|So I asked him: don't you ever sleep?|.2
+ask2~|And he said: then who would drive the truck?|.45
+hat|So I took his hat. And I tucked him in.|.3
+end1|So if you hear the music at 3 AM, don't be scared. It's just me.|.25
+end2|But seriously. You gotta stop dreaming about chickens!|1.4
